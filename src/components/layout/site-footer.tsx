@@ -52,8 +52,8 @@ export function SiteFooter() {
         <p className="mt-3 text-lg text-cream/80">{ORDER_NOTICE}</p>
         <OrderButtonGroup variant="footer" />
 
-        <ul className="mt-12 flex flex-col items-center justify-center gap-4 text-cream/90 sm:flex-row sm:gap-8">
-          <li className="flex items-center gap-2">
+        <ul className="mt-12 flex flex-col items-center justify-center gap-1 text-cream/90 sm:flex-row sm:gap-8">
+          <li className="flex min-h-11 items-center gap-2">
             <MapPin className="size-5 text-pink" aria-hidden="true" />
             {LOCATION}
           </li>
@@ -62,7 +62,7 @@ export function SiteFooter() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 underline-offset-4 hover:underline"
+              className="flex min-h-11 items-center gap-2 underline-offset-4 hover:underline"
             >
               <MessageCircle className="size-5 text-pink" aria-hidden="true" />
               {WHATSAPP_DISPLAY}
@@ -73,7 +73,7 @@ export function SiteFooter() {
               href={INSTAGRAM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 underline-offset-4 hover:underline"
+              className="flex min-h-11 items-center gap-2 underline-offset-4 hover:underline"
             >
               <InstagramIcon className="size-5 text-pink" />
               {INSTAGRAM_HANDLE}

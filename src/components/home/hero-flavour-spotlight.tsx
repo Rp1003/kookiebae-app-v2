@@ -273,7 +273,7 @@ export function HeroFlavourSpotlight() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`Order ${cookie.name} on WhatsApp`}
-                className="grid size-9 place-items-center rounded-full bg-choc text-cream transition-transform hover:scale-110"
+                className="grid size-10 place-items-center rounded-full bg-choc text-cream transition-transform hover:scale-110"
               >
                 <ArrowUpRight className="size-4" aria-hidden="true" />
               </a>

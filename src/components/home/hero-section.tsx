@@ -31,7 +31,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, ease: EASE_OUT }}
-            className="inline-flex items-center gap-2 rounded-full border-2 border-choc/15 bg-white/60 px-4 py-1.5 text-sm font-bold backdrop-blur"
+            className="inline-flex items-center gap-1.5 rounded-full border-2 border-choc/15 bg-white/60 px-3 py-1.5 text-xs font-bold whitespace-nowrap backdrop-blur min-[360px]:gap-2 min-[360px]:px-4 min-[360px]:text-sm"
           >
             <Sparkles className="size-4 text-teal" aria-hidden="true" />
             Eggless · Whole wheat · Ahmedabad

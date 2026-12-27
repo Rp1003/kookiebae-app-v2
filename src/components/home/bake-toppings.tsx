@@ -254,7 +254,7 @@ export const BAKE_RECIPES: BakeRecipe[] = [
     swirl: 'nutella',
     callouts: [
       { label: 'Chocolate chunks', dot: 'bg-chip', cls: 'top-[4%] -left-[6%]', start: 0.27 },
-      { label: 'Biscoff biscuits', dot: 'bg-[#c98a46]', cls: 'top-[26%] -right-[8%]', start: 0.33 },
+      { label: 'Biscoff biscuits', dot: 'bg-[#c98a46]', cls: 'top-[26%] right-[6%] xl:-right-[8%]', start: 0.33 },
       { label: 'Crunchy nuts', dot: 'bg-[#a8703d]', cls: 'bottom-[22%] -left-[6%]', start: 0.39 },
       { label: 'Nutella swirl', dot: 'bg-nutella', cls: 'bottom-[4%] right-[2%]', start: 0.44 },
     ],
@@ -272,7 +272,7 @@ export const BAKE_RECIPES: BakeRecipe[] = [
     swirl: 'cream',
     callouts: [
       { label: 'White chocolate', dot: 'bg-[#efe3cf]', cls: 'top-[4%] -left-[6%]', start: 0.27 },
-      { label: 'Oreo pieces', dot: 'bg-[#241614]', cls: 'top-[26%] -right-[8%]', start: 0.34 },
+      { label: 'Oreo pieces', dot: 'bg-[#241614]', cls: 'top-[26%] right-[6%] xl:-right-[8%]', start: 0.34 },
       { label: 'Cheesecake swirl', dot: 'bg-[#efe0c6]', cls: 'bottom-[4%] right-[2%]', start: 0.44 },
     ],
   },

@@ -67,7 +67,7 @@ export function SiteNav() {
           />
         </Link>
 
-        <ul className="hidden items-center gap-1 md:flex">
+        <ul className="hidden items-center gap-1 lg:flex">
           {NAV_LINKS.map((link) => (
             <li key={link.href}>
               <a
@@ -103,7 +103,7 @@ export function SiteNav() {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? 'Close menu' : 'Open menu'}
-            className="grid size-11 cursor-pointer place-items-center rounded-full bg-choc text-cream md:hidden"
+            className="grid size-11 cursor-pointer place-items-center rounded-full bg-choc text-cream lg:hidden"
           >
             {open ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
@@ -118,7 +118,7 @@ export function SiteNav() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -8, scale: 0.98, transition: { duration: 0.15 } }}
             transition={{ duration: 0.25, ease: EASE_OUT }}
-            className="mx-auto mt-2 flex max-w-[1100px] origin-top flex-col gap-1 rounded-[28px] bg-mint/95 p-3 shadow-[0_10px_30px_rgb(110_55_42/0.14)] backdrop-blur-md md:hidden"
+            className="mx-auto mt-2 flex max-w-[1100px] origin-top flex-col gap-1 rounded-[28px] bg-mint/95 p-3 shadow-[0_10px_30px_rgb(110_55_42/0.14)] backdrop-blur-md lg:hidden"
           >
             {NAV_LINKS.map((link, i) => (
               <motion.li

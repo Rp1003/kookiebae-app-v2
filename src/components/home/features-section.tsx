@@ -50,7 +50,7 @@ export function FeaturesSection() {
                     height={accent.height}
                     alt=""
                     sizes="160px"
-                    className="pointer-events-none absolute -right-4 -bottom-6 w-[130px] animate-float drop-shadow-[0_20px_20px_rgb(0_0_0/0.35)] motion-reduce:animate-none sm:w-[160px] [transform:translateZ(70px)]"
+                    className="pointer-events-none absolute -top-8 -right-3 w-[110px] animate-float drop-shadow-[0_20px_20px_rgb(0_0_0/0.35)] motion-reduce:animate-none sm:w-[130px] lg:top-auto lg:-right-4 lg:-bottom-6 lg:w-[160px] [transform:translateZ(70px)]"
                   />
                 )}
               </TiltCard>
